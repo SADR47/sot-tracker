@@ -1,0 +1,15 @@
+<resources>
+    <color name="bg">#FF0C0E11</color>
+    <color name="surface">#FF16191E</color>
+    <color name="surface2">#FF1F232A</color>
+    <color name="text">#FFF2F4F7</color>
+    <color name="text2">#FF98A1AE</color>
+    <color name="line">#FF262B33</color>
+    <color name="accent">#FF3DDC84</color>
+    <color name="screen_on">#FF5B93FF</color>
+    <color name="screen_off">#FFB08CFF</color>
+    <color name="good">#FF3DDC84</color>
+    <color name="warn">#FFF5B83D</color>
+    <color name="bad">#FFFF6369</color>
+    <color name="on_accent">#FF06210F</color>
+</resources>
